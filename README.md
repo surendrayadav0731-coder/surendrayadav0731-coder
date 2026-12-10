@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C2A8&height=190&section=header&text=Surendra%20G.&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Electrical%20%26%20Electronics%20Engineer%20%7C%20Embedded%20Systems%20%7C%20IoT%20%7C%20VLSI&descSize=17&descAlignY=58" alt="Surendra G. banner"/>
+<img src="./assets/banner.svg" alt="Surendra G. banner" width="100%"/>
 
 <a href="https://github.com/surendrayadav0731-coder">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=700&lines=Final-Year+B.E.+EEE+%7C+New+Horizon+College+of+Engineering;Building+smartphone-independent+AI+wearables;ESP32+%E2%80%A2+LTE+%E2%80%A2+BLE+%E2%80%A2+Embedded+C+%E2%80%A2+Node.js;Open+to+Internships+and+Graduate+Engineer+Trainee+roles" alt="Typing animation"/>
@@ -103,13 +103,14 @@ flowchart LR
 ---
 
 ### 2. Smart Indoor Air Quality Monitoring and Purification System
-`ESP32` `PMS5003` `MQ135` `DHT22` `Blynk` `ThingSpeak`
+`ESP32` `PMS5003` `MQ135` `DHT22` `Blynk` `Relay Control` &nbsp;|&nbsp; ✅ **Working prototype (academic project)**
 
-An IoT system that monitors particulate matter, gas levels, temperature and humidity, then switches a purification unit (HEPA filter, carbon filter and exhaust fan) through relays using threshold-based logic.
+An IoT-enabled prototype that monitors particulate matter (PM2.5/PM10), gas levels (CO₂/VOC-equivalent via MQ135), temperature and humidity. The ESP32 switches a HEPA filter, an exhaust fan and an activated-carbon filter through relays, using threshold logic with hysteresis to avoid rapid ON/OFF switching.
 
-- Real-time monitoring on Blynk and ThingSpeak
-- Automatic relay control based on sensor readings
-- Skills used: Embedded C, ADC, UART, GPIO, hardware integration
+- Pollutant-specific activation instead of running every unit continuously
+- Live readings and status on a Blynk dashboard
+- Local indicators: LCD, LEDs and buzzer
+- Skills used: Embedded C, ADC, UART, GPIO, relay control, hardware integration
 
 ---
 
@@ -182,7 +183,5 @@ I enjoy talking with engineers and researchers about embedded systems, VLSI and 
 <div align="center">
 
 *Learning. Building. Innovating.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2A8,100:0A66C2&height=100&section=footer" alt="footer"/>
 
 </div>
