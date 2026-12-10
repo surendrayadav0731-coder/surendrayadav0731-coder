@@ -165,9 +165,6 @@ A solar-assisted power management concept for electric vehicles. A 20 W solar pa
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=surendrayadav0731-coder&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=surendrayadav0731-coder&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
-
 <img src="https://streak-stats.demolab.com?user=surendrayadav0731-coder&theme=tokyonight&hide_border=true" height="165" alt="Contribution streak"/>
 
 </div>
