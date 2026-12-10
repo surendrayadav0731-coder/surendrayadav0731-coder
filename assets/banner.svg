@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Surendra G. - Electrical and Electronics Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A66C2"/>
+      <stop offset="100%" stop-color="#00C2A8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="200" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2">
+    <path d="M0 150 H180 L210 120 H420"/>
+    <path d="M580 50 H760 L790 80 H1000"/>
+    <path d="M640 170 H820 L850 140 H1000"/>
+    <path d="M0 40 H120 L150 70 H300"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.35">
+    <circle cx="420" cy="120" r="5"/>
+    <circle cx="580" cy="50" r="5"/>
+    <circle cx="300" cy="70" r="5"/>
+    <circle cx="640" cy="170" r="5"/>
+  </g>
+  <text x="500" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Surendra G.</text>
+  <text x="500" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#ffffff" fill-opacity="0.95">Electrical &amp; Electronics Engineer  |  Embedded Systems  |  IoT  |  VLSI</text>
+</svg>
